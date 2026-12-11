@@ -1,9 +1,9 @@
 ---
-import { TESTFLIGHT_URL } from '../data/links';
+import { APP_STORE_URL } from '../data/links';
 
 /**
  * Der Abschnitt „BrewMind holen“ für Seiten, auf denen jemand ohne App landet
- * (/r/ und /e/). Ein Ort, damit die Wege zur Beta auf beiden gleich bleiben.
+ * (/r/ und /e/). Ein Ort, damit die Wege zur App auf beiden gleich bleiben.
  */
 const knopf =
   'inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-on-accent text-sm font-semibold hover:bg-accent-pressed transition-colors';
@@ -12,19 +12,19 @@ const knopf =
 <section class="mt-14" aria-labelledby="app-holen">
   <h2 id="app-holen" class="text-xl font-semibold text-ink mb-2">BrewMind holen</h2>
   <p class="text-ink-2 leading-relaxed mb-6">
-    BrewMind läuft als kostenlose Beta auf iPhone und Android, mit einer
-    Bluetooth-Waage oder ohne. Keine Warteliste. In der App meldest du dich mit Apple oder Google an.
+    BrewMind ist kostenlos, auf dem iPhone im App Store, auf Android als Beta
+    über Google Play. Mit einer Bluetooth-Waage oder ohne. In der App meldest
+    du dich mit Apple oder Google an.
   </p>
 
   <div class="grid gap-4 sm:grid-cols-2">
     <div class="rounded-2xl bg-surface border border-border p-6 flex flex-col">
       <h3 class="text-lg font-semibold text-ink mb-2">iPhone</h3>
       <p class="text-ink-2 leading-relaxed mb-5">
-        Über Apples TestFlight-App. Link öffnen, TestFlight installieren,
-        danach bist du direkt drin.
+        Im App Store, ab iOS 16.4. Laden, anmelden, loslegen.
       </p>
-      <a href={TESTFLIGHT_URL} target="_blank" rel="noopener" class={`mt-auto ${knopf}`}>
-        Beta über TestFlight öffnen
+      <a href={APP_STORE_URL} target="_blank" rel="noopener" class={`mt-auto ${knopf}`}>
+        Im App Store laden
       </a>
     </div>
 
