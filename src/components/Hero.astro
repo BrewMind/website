@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import cockpit from '../assets/screens/cockpit.png';
-import { TESTFLIGHT_URL } from '../data/links';
+import { APP_STORE_URL } from '../data/links';
 ---
 
 <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pt-28 pb-20">
@@ -59,18 +59,19 @@ import { TESTFLIGHT_URL } from '../data/links';
         </p>
 
         <!--
-          Der erste Knopf ist die Beta, nicht der App Store: die App ist noch
-          nicht drin, und wer hier landet, soll testen koennen, ohne bis ans
-          Seitenende zu scrollen.
+          Der erste Knopf fuehrt in den App Store, der zweite zur Android-Beta:
+          Android ist noch im geschlossenen Test bei Google Play. TestFlight
+          fuer neue iPhone-Versionen steht nur im Abschnitt weiter unten, hier
+          oben waeren drei Knoepfe einer zu viel.
         -->
         <div class="flex flex-col sm:flex-row items-center lg:justify-start justify-center gap-4 mb-5">
           <a
-            href={TESTFLIGHT_URL}
+            href={APP_STORE_URL}
             target="_blank"
             rel="noopener"
             class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-on-accent text-sm font-semibold hover:bg-accent-pressed transition-colors"
           >
-            Beta auf dem iPhone testen
+            Im App Store laden
           </a>
 
           <a
@@ -83,7 +84,7 @@ import { TESTFLIGHT_URL } from '../data/links';
         </div>
 
         <p class="text-sm text-ink-3 mb-10 animate">
-          Kostenlose Beta für iPhone (TestFlight) und Android (Google Play), ohne Warteliste.
+          Kostenlos im App Store fürs iPhone. Auf Android als Beta über Google Play, ohne Warteliste.
         </p>
 
         <a href="#features" class="inline-flex items-center gap-2 text-sm font-medium text-accent hover:text-accent-pressed transition-colors animate">

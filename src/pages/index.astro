@@ -8,11 +8,13 @@ import AppShowcase from '../components/AppShowcase.astro';
 import Principles from '../components/Principles.astro';
 import Beta from '../components/Beta.astro';
 import Footer from '../components/Footer.astro';
+import { APP_STORE_URL } from '../data/links';
 
 /**
  * Strukturierte Daten der Startseite. Herausgeber-Angaben wie im Impressum
- * (Tegrovio, Dominik Palzer). Bewusst ohne aggregateRating: es gibt keine
- * Bewertungen, und TestFlight ist (noch) kein App-Store-Eintrag.
+ * (Tegrovio, Dominik Palzer). downloadUrl ist der App-Store-Eintrag (seit
+ * 2026-12-11), Android hat noch keinen öffentlichen. Bewusst ohne
+ * aggregateRating, solange es keine Bewertungen gibt.
  */
 const site = 'https://brewmind.app/';
 const publisher = {
@@ -37,12 +39,13 @@ const jsonLd = {
   applicationCategory: 'LifestyleApplication',
   inLanguage: 'de',
   image: `${site}og-image.png`,
+  downloadUrl: APP_STORE_URL,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
   publisher,
 };
 ---
 
-<Layout jsonLd={jsonLd}>
+<Layout jsonLd={jsonLd} appBanner>
   <Header />
   <main>
     <Hero />

@@ -1,11 +1,18 @@
 /**
- * Der TestFlight-Link der Website. Jeder Kanal hat einen eigenen Link, damit
- * App Store Connect zählen kann, woher die Tester kommen; dieser hier gehört
- * der Website und darf nirgends sonst auftauchen. Liste aller Links:
+ * Der App-Store-Eintrag, seit 2026-12-11 öffentlich (Version 1.0). Mit
+ * Länderpfad /de/: ohne ihn liefert apps.apple.com eine 404, und den
+ * US-Store gibt es nicht, weil BrewMind dort nicht angeboten wird. Ein Ort
+ * für Hero, App-Abschnitt und „BrewMind holen“ auf /r/ und /e/.
+ */
+export const APP_STORE_ID = '6806380656';
+export const APP_STORE_URL = `https://apps.apple.com/de/app/brewmind-espresso-coach/id${APP_STORE_ID}`;
+
+/**
+ * Der TestFlight-Link der Website, für alle, die neue Versionen vor dem
+ * App Store testen. Jeder Kanal hat einen eigenen Link, damit App Store
+ * Connect zählen kann, woher die Tester kommen; dieser hier gehört der
+ * Website und darf nirgends sonst auftauchen. Liste aller Links:
  * brewmind-core/socials/beta-links.md
- *
- * Ein Ort für alle Stellen, die ihn zeigen (Hero, Header, Beta-Abschnitt),
- * damit ein Linkwechsel nicht eine davon vergisst.
  */
 export const TESTFLIGHT_URL = 'https://testflight.apple.com/join/9VptC31s';
 

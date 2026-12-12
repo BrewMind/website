@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '@fontsource/calistoga/400.css';
 import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/jetbrains-mono/500.css';
+import { APP_STORE_ID } from '../data/links';
 
 interface Props {
   title?: string;
@@ -14,6 +15,11 @@ interface Props {
   alternates?: { de: string; en: string };
   /** Seite nicht indexieren lassen (z. B. /r/, deren Inhalt in der Query steht). */
   noindex?: boolean;
+  /**
+   * Smart App Banner von Safari auf dem iPhone („Laden“ oder „Öffnen“), nur
+   * auf Seiten, über die jemand zur App kommt: Start, /r/ und /e/.
+   */
+  appBanner?: boolean;
 }
 
 const {
@@ -22,7 +28,8 @@ const {
   lang = 'de',
   jsonLd,
   alternates,
-  noindex = false
+  noindex = false,
+  appBanner = false
 } = Astro.props;
 
 const ogImage = new URL('/og-image.png', Astro.site);
@@ -43,6 +50,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta name="color-scheme" content="dark" />
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
+    {appBanner && <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />}
     <!-- Scroll-Animationen verstecken Inhalt nur, wenn JavaScript laeuft (siehe global.css) -->
     <script is:inline>document.documentElement.classList.add('js');</script>
 
