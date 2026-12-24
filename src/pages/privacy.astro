@@ -77,6 +77,13 @@ import Footer from '../components/Footer.astro';
         only if you consent to the error reports (Section&nbsp;4, “Error reports”).
       </p>
       <p>
+        <strong>Reading aloud:</strong> When the app reads the guide to you, it passes the text
+        of the step to your device's speech output, including your values (for example the coffee
+        dose). Nothing is sent to me, and the app does not record anything. Which voice speaks,
+        and whether it uses the network to do so, depends on your device's settings. You can
+        switch off reading aloud in the guide.
+      </p>
+      <p>
         <strong>Deletion:</strong> You delete individual shots, beans or equipment in the app.
         What happens in the account in that case is set out in Section&nbsp;4 under “Backup and
         restore”. If you uninstall the app, the operating system removes the database on the
@@ -175,7 +182,8 @@ import Footer from '../components/Footer.astro';
         </li>
         <li>
           your machines and grinders with the names you have given them, for grinders also the
-          scale of the grind setting
+          scale of the grind setting and your answer on how you fill the grinder, for machines
+          also your answer on what kind of machine it is
         </li>
         <li>
           your scales with type, manufacturer and model, plus <strong>the name under which the
@@ -186,7 +194,10 @@ import Footer from '../components/Footer.astro';
           <strong>the measurement curves</strong> of the scale (weight and flow rate over time)
           per shot
         </li>
-        <li>your two answers about your equipment from the setup</li>
+        <li>
+          your two answers about your equipment from the setup and, if you set it in
+          „Verwaltung“, your accessories (puck screen, needle tool)
+        </li>
         <li>
           per entry, the version of the app that backed it up and the time of receipt
         </li>
@@ -920,7 +931,7 @@ import Footer from '../components/Footer.astro';
         leave the device, I will adapt this policy beforehand.
       </p>
 
-      <p class="stand">Last updated: 23 December 2026</p>
+      <p class="stand">Last updated: 24 December 2026</p>
     </article>
   </main>
   <Footer />
