@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import cockpit from '../assets/screens/cockpit.png';
+import vorschlag from '../assets/screens/vorschlag.png';
 import { APP_STORE_URL } from '../data/links';
 ---
 
@@ -54,8 +54,8 @@ import { APP_STORE_URL } from '../data/links';
         <p class="text-lg text-ink-2 max-w-xl mx-auto lg:mx-0 mb-9 leading-relaxed">
           BrewMind nimmt jeden Shot auf, live über die Bluetooth-Waage oder
           per Timer, und merkt sich pro Bohne, was funktioniert hat. Vor dem
-          nächsten Shot steht ein Vorschlag: ein Hebel, ein Satz. Damit die
-          nächste Tüte nicht wieder halb im Einstellen draufgeht.
+          nächsten Shot steht ein Vorschlag: eine Änderung, kurz begründet.
+          Damit die nächste Tüte nicht wieder halb im Einstellen draufgeht.
         </p>
 
         <!--
@@ -104,8 +104,8 @@ import { APP_STORE_URL } from '../data/links';
           <div class="rounded-[43px] bg-black p-[9px]">
             <div class="aspect-[1320/2868] rounded-[34px] overflow-hidden bg-bg">
               <Image
-                src={cockpit}
-                alt="Das Bohnen-Cockpit von BrewMind: Hinweis „Alles gesichert, 214 Shots liegen jetzt in deinem Konto“, darunter aktive Bohne, Tag nach Röstung und die letzte gute Einstellung"
+                src={vorschlag}
+                alt="Vor dem Shot: Vorschlag „Mahlgrad 0,3 gröber“ mit Begründung und den Knöpfen „6,9 übernehmen“ und „Bei 6,6 bleiben“, darunter Getränk, eine oder zwei Tassen und die Werte als Karten"
                 width={780}
                 format="webp"
                 loading="eager"

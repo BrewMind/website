@@ -1,6 +1,7 @@
 ---
 import { Image, getImage } from 'astro:assets';
-import vorschlag from '../assets/screens/vorschlag.png';
+import cockpit from '../assets/screens/cockpit.png';
+import anleitung from '../assets/screens/anleitung.png';
 import shotLive from '../assets/screens/shot-live.png';
 import shotAbschluss from '../assets/screens/shot-abschluss.png';
 import history from '../assets/screens/history.png';
@@ -8,29 +9,34 @@ import shotDetail from '../assets/screens/shot-detail.png';
 
 const shots = [
   {
-    src: vorschlag,
-    alt: 'Vorbereitungs-Screen mit dem Coach-Vorschlag „Mahlgrad 0,3 gröber“ und einem Knopf zum Übernehmen am Mahlgrad-Stepper',
-    caption: 'Vorbereitung: ein Hebel, ein Satz, ein Tippen zum Übernehmen',
+    src: cockpit,
+    alt: 'Startseite der App mit aktiver Bohne, Tag nach Röstung und der letzten guten Einstellung: Mahlgrad 6,9, 18,0\u00A0g Dosis, 32,0\u00A0g Ziel, 94\u00A0°C',
+    caption: 'Startseite: deine Bohne und die letzte gute Einstellung',
+  },
+  {
+    src: anleitung,
+    alt: 'Anleitung, Schritt 3 von 6, „Andrücken“: Bild vom Tamper im Siebträger, Umschalter „So geht es“ und „Häufiger Fehler“, darunter „Drück das Pulver gerade und fest nach unten“',
+    caption: 'Anleitung: jeder Handgriff als bewegtes Bild, auch der häufige Fehler',
   },
   {
     src: shotLive,
-    alt: 'Aufnahme-Screen mit Zeit ab Pumpenstart, Live-Gewicht und Fortschritt zum Ziel-Yield',
-    caption: 'Aufnahme: Zeit ab Pumpenstart, Gewicht, Ziel-Fortschritt',
+    alt: 'Laufende Aufnahme bei 22,1\u00A0s mit 16,8\u00A0g in der Tasse, Flow 2,0\u00A0g/s, Balken bis zum Ziel von 32\u00A0g und Gewichtskurve',
+    caption: 'Während des Shots: Zeit, Gewicht und wie viel noch fehlt',
   },
   {
     src: shotAbschluss,
-    alt: 'Abschluss-Screen: 27,5\u00A0s im Zielband, Antwort „Alles so lassen, Bestwert gemerkt“, darunter Geschmack in drei Reihen (Extraktion, Körper, Gesamt) und die Messwerte',
-    caption: 'Abschluss: Zeit, Antwort und Geschmack auf einem Screen',
+    alt: 'Nach dem Shot: 28,7\u00A0s im Zielbereich, Antwort „Alles so lassen, Bestwert gemerkt“, darunter Geschmack, Mundgefühl und „Alles perfekt“',
+    caption: 'Danach: sagen, wie er schmeckt, und lesen, was als Nächstes dran ist',
   },
   {
     src: history,
-    alt: 'History-Liste, nach Bohne und Getränk gruppiert, mit Bestwert je Getränk',
-    caption: 'History: nach Bohne und Getränk, Bestwert vorne',
+    alt: 'History einer Bohne: Filter für eine oder zwei Tassen, darunter je Tüte eine Karte mit Shots nach Getränk und Bestwert',
+    caption: 'History: jede Tüte mit ihren Shots, der Stern zeigt die beste Einstellung',
   },
   {
     src: shotDetail,
-    alt: 'Shot-Detail mit Stift zum Bearbeiten, Geschmack, Kennzahlen, Gewichts- und Flow-Kurve, First Drip und Pumpenstopp markiert',
-    caption: 'Detail: Gewichts- und Flow-Kurve, First Drip, Pumpenstopp',
+    alt: 'Ein Shot im Detail: Geschmack, Kennzahlen, Gewichts- und Flow-Kurve, erster Tropfen und Pumpenstopp markiert',
+    caption: 'Im Detail: wann der erste Tropfen kam und wie schnell der Kaffee lief',
   },
 ];
 
@@ -54,7 +60,7 @@ const gross = await Promise.all(
     </div>
 
     <!-- Mobil als Snap-Reihe, ab Desktop als Raster -->
-    <div class="flex md:grid md:grid-cols-3 lg:grid-cols-5 gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
+    <div class="flex md:grid md:grid-cols-3 lg:grid-cols-6 gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
       {shots.map((shot, i) => (
         <figure class={`animate stagger-${(i % 4) + 1} shrink-0 w-[70vw] sm:w-[45vw] md:w-auto snap-center m-0`}>
           <button
